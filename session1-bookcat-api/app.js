@@ -1,6 +1,5 @@
+
 const express = require('express');
-const express = require('express');
-const sql = require('mssql'); // new line
 const app = express();
 app.get('/', (req, res) => {
     res.send('Welcome to the Book Category API');
@@ -13,6 +12,10 @@ app.get('/categories', (req, res) => {
         { id: 3, name: 'Biography' }
         ]);
     });
+
+app.get('/about', (req, res) => { 
+    res.send('Hello! I am a student building my first backend REST API using Node.js and Express.'); 
+});
 
 app.listen(3000, () => {
     console.log('Listening on port 3000');
